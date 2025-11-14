@@ -5,7 +5,7 @@
 </div>
 <br>
 
-SlashContract is a decentralized application (dApp) built on the Aptos blockchain ⛓️ using Next.js. It provides a trustless platform for employers and workers to create, manage, and settle work agreements 🤝. By leveraging smart contracts, it ensures that funds are held in escrow 💰 and disbursed automatically according to predefined rules, fostering transparency and security 🔍.
+SlashContract is a decentralized application (dApp) built on the Aptos blockchain ⛓️ using Next.js. It provides a trustless platform for employers and workers to create, manage, and settle work agreements . By leveraging smart contracts, it ensures that funds are held in escrow 💰 and disbursed automatically according to predefined rules, fostering transparency and security 🔍.
 
 The application currently features a fully functional landing page and an employer dashboard for contract management.
 
